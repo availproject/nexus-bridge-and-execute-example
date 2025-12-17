@@ -28,7 +28,7 @@ export default function AppHome() {
   async function handleInitializeNexus() {
     await nexus.initialize(store.provider!);
     store.initializeNexus();
-    const balances = await nexus.getUnifiedBalances(false);
+    const balances = await nexus.getBalancesForBridge();
     store.setBalances(balances);
   }
 
