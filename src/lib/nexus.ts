@@ -16,4 +16,8 @@ const nexus = new NexusSDK({
   debug: true,
 });
 
+console.debug("Using debugnet config")
+
+console.debug("Nexus Instance", nexus);
+
 export default nexus;
